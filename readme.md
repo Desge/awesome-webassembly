@@ -16,6 +16,7 @@ A curation of WebAssembly resources, projects, and communities.
   - [Libraries](#libraries)
   - [Tools](#tools)
   - [Frameworks](#frameworks)
+  - [Games](#games)
 - [Communities](#communities)
 
 ## Resources
@@ -115,6 +116,10 @@ A curation of WebAssembly resources, projects, and communities.
 - [Yew](https://yew.rs/) - Rust framework for building web applications using WebAssembly.
 - [Leptos](https://github.com/leptos-rs/leptos) - Full-stack Rust framework for WebAssembly web apps.
 - [Parallax](https://github.com/xuckless/parallax) - Rust GPUI apps in the browser on WebGPU or WebGL2, the same code as on desktop and mobile.
+
+### Games
+
+- [Grainfall](https://github.com/snoopyzak/grainfall) - Falling-sand sandbox written in C++20 and compiled to a 55 KB WebAssembly module, [playable in the browser](https://snoopyzak.itch.io/grainfall).
 
 ## Communities
 
