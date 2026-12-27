@@ -108,6 +108,7 @@ A curation of WebAssembly resources, projects, and communities.
 
 - [Appbooks](https://oktaspot.com/appbooks/) - Turns App Store Connect financial reports and Google Play earnings reports into a balanced double-entry book with CSV, Xero and QuickBooks exports. Its book engine is a Rust module compiled to WebAssembly that runs in the browser, and report files are not uploaded. Closed source; free for one period at a time.
 - [OpenFlux](https://github.com/d1ff1cult0/OpenFlux) - Power-flow solver for electricity grids in Rust, compiled to WebAssembly, that solves, edits and converts MATPOWER, PSS/E and pandapower networks [in the browser](https://openflux.eu/engineer/grid) without uploading them.
+- [BloodKit](https://github.com/z99wE/BloodKit) - Packages Blood WebAssembly libraries for Node.js and browsers, generates JavaScript and TypeScript bindings, and validates release artifacts.
 
 ### Frameworks
 
